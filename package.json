@@ -1,0 +1,21 @@
+{
+  "name": "changelog-section-maker",
+  "version": "0.1.0",
+  "description": "Generate a clean changelog section from commit messages.",
+  "type": "module",
+  "bin": {
+    "changelog-section-maker": "bin/changelog-section-maker.js",
+    "changelog-section": "bin/changelog-section-maker.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "check": "node --test && node bin/changelog-section-maker.js --help && node bin/changelog-section-maker.js --file examples/commits.txt --version 1.3.0 && node bin/changelog-section-maker.js --file examples/commits.txt --version 1.3.0 --format json > /tmp/changelog-section-maker.json && node -e \"JSON.parse(require('fs').readFileSync('/tmp/changelog-section-maker.json','utf8'))\""
+  },
+  "keywords": ["changelog", "release", "conventional-commits", "markdown", "cli", "developer-tools"],
+  "author": "funnyhcat-dotcom",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "repository": { "type": "git", "url": "git+https://github.com/funnyhcat-dotcom/changelog-section-maker.git" },
+  "bugs": { "url": "https://github.com/funnyhcat-dotcom/changelog-section-maker/issues" },
+  "homepage": "https://github.com/funnyhcat-dotcom/changelog-section-maker#readme"
+}
